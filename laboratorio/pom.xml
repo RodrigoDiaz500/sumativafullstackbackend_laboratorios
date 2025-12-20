@@ -15,10 +15,10 @@
     </parent>
 
     <groupId>duoc.uc</groupId>
-    <artifactId>usuarios</artifactId>
+    <artifactId>laboratorios</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>usuarios</name>
-    <description>Microservicio de Usuarios</description>
+    <name>laboratorios</name>
+    <description>Microservicio de Laboratorios</description>
 
     <properties>
         <java.version>21</java.version>
@@ -45,7 +45,7 @@
         <dependency>
             <groupId>com.oracle.database.jdbc</groupId>
             <artifactId>ojdbc11</artifactId>
-            <scope>runtime</scope>
+            <version>23.3.0.23.09</version>
         </dependency>
 
         <!-- Lombok -->
@@ -66,6 +66,23 @@
             <groupId>org.mockito</groupId>
             <artifactId>mockito-core</artifactId>
             <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.jdbc</groupId>
+            <artifactId>ojdbc8</artifactId>
+        </dependency>
+
+        <dependency>        
+            <groupId>com.oracle.database.security</groupId>
+            <artifactId>oraclepki</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.security</groupId>
+            <artifactId>osdt_cert</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.security</groupId>
+            <artifactId>osdt_core</artifactId>
         </dependency>
 
     </dependencies>
